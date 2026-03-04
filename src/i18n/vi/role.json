@@ -1,0 +1,9 @@
+{
+  "notFound": "Không tìm thấy vai trò",
+  "alreadyExists": "Vai trò đã tồn tại",
+  "created": "Tạo vai trò thành công",
+  "updated": "Cập nhật vai trò thành công",
+  "deleted": "Xóa vai trò thành công",
+  "listRetrieved": "Lấy danh sách vai trò thành công",
+  "retrieved": "Lấy thông tin vai trò thành công"
+}

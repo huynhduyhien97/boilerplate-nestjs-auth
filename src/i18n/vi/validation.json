@@ -1,0 +1,49 @@
+{
+  "email": {
+    "invalid": "Địa chỉ email không hợp lệ",
+    "required": "Email là bắt buộc"
+  },
+  "password": {
+    "required": "Mật khẩu là bắt buộc",
+    "minLength": "Mật khẩu phải có ít nhất 8 ký tự",
+    "maxLength": "Mật khẩu không được vượt quá 50 ký tự"
+  },
+  "fullName": {
+    "required": "Họ và tên là bắt buộc",
+    "maxLength": "Họ và tên không được vượt quá 100 ký tự"
+  },
+  "name": {
+    "required": "Tên là bắt buộc"
+  },
+  "resource": {
+    "required": "Tài nguyên là bắt buộc"
+  },
+  "action": {
+    "required": "Hành động là bắt buộc"
+  },
+  "roleIds": {
+    "required": "Danh sách ID vai trò là bắt buộc",
+    "isArray": "Danh sách ID vai trò phải là mảng",
+    "isUuid": "Mỗi ID vai trò phải là UUID hợp lệ"
+  },
+  "permissionIds": {
+    "isArray": "Danh sách ID quyền phải là mảng",
+    "isUuid": "Mỗi ID quyền phải là UUID hợp lệ"
+  },
+  "deviceInfo": {
+    "isString": "Thông tin thiết bị phải là chuỗi ký tự"
+  },
+  "refreshToken": {
+    "required": "Refresh token là bắt buộc"
+  },
+  "opaqueToken": {
+    "required": "Opaque token là bắt buộc"
+  },
+  "page": {
+    "min": "Trang phải từ 1 trở lên"
+  },
+  "limit": {
+    "min": "Giới hạn phải từ 1 trở lên",
+    "max": "Giới hạn không được vượt quá 100"
+  }
+}

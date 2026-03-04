@@ -1,0 +1,49 @@
+{
+  "email": {
+    "invalid": "Email address is not valid",
+    "required": "Email is required"
+  },
+  "password": {
+    "required": "Password is required",
+    "minLength": "Password must be at least 8 characters",
+    "maxLength": "Password must not exceed 50 characters"
+  },
+  "fullName": {
+    "required": "Full name is required",
+    "maxLength": "Full name must not exceed 100 characters"
+  },
+  "name": {
+    "required": "Name is required"
+  },
+  "resource": {
+    "required": "Resource is required"
+  },
+  "action": {
+    "required": "Action is required"
+  },
+  "roleIds": {
+    "required": "Role IDs are required",
+    "isArray": "Role IDs must be an array",
+    "isUuid": "Each role ID must be a valid UUID"
+  },
+  "permissionIds": {
+    "isArray": "Permission IDs must be an array",
+    "isUuid": "Each permission ID must be a valid UUID"
+  },
+  "deviceInfo": {
+    "isString": "Device info must be a string"
+  },
+  "refreshToken": {
+    "required": "Refresh token is required"
+  },
+  "opaqueToken": {
+    "required": "Opaque token is required"
+  },
+  "page": {
+    "min": "Page must be at least 1"
+  },
+  "limit": {
+    "min": "Limit must be at least 1",
+    "max": "Limit must not exceed 100"
+  }
+}

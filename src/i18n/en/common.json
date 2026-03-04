@@ -1,0 +1,5 @@
+{
+  "forbidden": "You do not have permission to perform this action",
+  "internalError": "Internal server error",
+  "validationFailed": "Validation failed"
+}

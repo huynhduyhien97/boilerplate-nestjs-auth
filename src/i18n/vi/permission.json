@@ -1,0 +1,7 @@
+{
+  "notFound": "Không tìm thấy quyền",
+  "alreadyExists": "Quyền đã tồn tại",
+  "created": "Tạo quyền thành công",
+  "deleted": "Xóa quyền thành công",
+  "listRetrieved": "Lấy danh sách quyền thành công"
+}

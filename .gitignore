@@ -1,0 +1,78 @@
+# ─── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Build output ─────────────────────────────────────────────────────────────
+dist/
+build/
+
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example          # keep the example file
+
+# ─── RSA Keys (NEVER commit) ──────────────────────────────────────────────────
+keys/
+*.pem
+*_b64.txt
+
+# ─── Test & Coverage ──────────────────────────────────────────────────────────
+coverage/
+coverage-e2e/
+*.lcov
+junit-*.xml
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-debug.log*
+pnpm-debug.log*
+
+# ─── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ─── IDEs & Editors ───────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+*~
+
+# ─── TypeScript ───────────────────────────────────────────────────────────────
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ─── Docker ───────────────────────────────────────────────────────────────────
+# Keep docker-compose.yml tracked, but ignore overrides
+docker-compose.override.yml
+
+# ─── Database ─────────────────────────────────────────────────────────────────
+*.sqlite
+*.sqlite3
+*.db
+
+# ─── Temporary / Misc ─────────────────────────────────────────────────────────
+tmp/
+temp/
+.tmp/
+.cache/
+.parcel-cache/
+
+# ─── SonarQube local scanner cache ────────────────────────────────────────────
+.scannerwork/

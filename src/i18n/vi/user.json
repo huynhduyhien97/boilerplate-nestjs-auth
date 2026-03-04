@@ -1,0 +1,8 @@
+{
+  "notFound": "Không tìm thấy người dùng",
+  "emailTaken": "Email đã được đăng ký",
+  "profileRetrieved": "Lấy thông tin cá nhân thành công",
+  "profileUpdated": "Cập nhật thông tin cá nhân thành công",
+  "listRetrieved": "Lấy danh sách người dùng thành công",
+  "rolesAssigned": "Gán vai trò thành công"
+}

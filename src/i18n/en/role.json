@@ -1,0 +1,9 @@
+{
+  "notFound": "Role not found",
+  "alreadyExists": "Role already exists",
+  "created": "Role created successfully",
+  "updated": "Role updated successfully",
+  "deleted": "Role deleted successfully",
+  "listRetrieved": "Roles retrieved successfully",
+  "retrieved": "Role retrieved successfully"
+}

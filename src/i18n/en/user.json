@@ -1,0 +1,8 @@
+{
+  "notFound": "User not found",
+  "emailTaken": "Email is already registered",
+  "profileRetrieved": "Profile retrieved successfully",
+  "profileUpdated": "Profile updated successfully",
+  "listRetrieved": "Users retrieved successfully",
+  "rolesAssigned": "Roles assigned successfully"
+}

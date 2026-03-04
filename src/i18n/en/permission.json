@@ -1,0 +1,7 @@
+{
+  "notFound": "Permission not found",
+  "alreadyExists": "Permission already exists",
+  "created": "Permission created successfully",
+  "deleted": "Permission deleted successfully",
+  "listRetrieved": "Permissions retrieved successfully"
+}

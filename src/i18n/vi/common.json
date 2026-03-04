@@ -1,0 +1,5 @@
+{
+  "forbidden": "Bạn không có quyền thực hiện thao tác này",
+  "internalError": "Lỗi hệ thống nội bộ",
+  "validationFailed": "Dữ liệu đầu vào không hợp lệ"
+}
